@@ -1,6 +1,6 @@
 # Funciones principales:
 
-La versión 1.0 actualmente está diseñada para trabajar desde consola o de un gui construido en java, se espera que la versión final también trabaje bajo Android java nativo.
+La versión 1.2 actualmente está diseñada para trabajar desde consola. Se espera integrar pronto con las librerías gráficas de Pŷthon para mostrar los datos en gráficos.
 
 El primer paso es importar las librerías correspondientes:
 
