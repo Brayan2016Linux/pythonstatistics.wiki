@@ -4,7 +4,7 @@ La versión 1.2 actualmente está diseñada para trabajar desde consola. Se espe
 
 El primer paso es importar las librerías correspondientes:
 
-`import statistics`
+`from statistics import descriptive_stat as stat`
 
 _Ejemplo 1:_ Lista de datos ordenada:
 
@@ -12,14 +12,14 @@ _Ejemplo 1:_ Lista de datos ordenada:
 
 `myValuesOrdered = []`
 
-`myValuesOrdered = statistics.orderedValues(myValues)`
+`myValuesOrdered = stat.ordered_values(myValues)`
 
 `print(myValuesOrdered)`
 
 
 _Ejemplo 2:_ Lista de cuartiles:
         
- `myQuartiles = statistics.quartile(myValues)`
+ `myQuartiles = stat.quartile(myValues)`
 
  `print("Los cuartiles son :")`
 
@@ -30,14 +30,14 @@ _Ejemplo 3:_ Cálculo de percentiles
         
  `print("Percentil Académico 75%: ")`
 
- `myPercentileAc25 = statistics.PercentileR6(myValues, 75);`
+ `myPercentileAc25 = stat.percentile_R6(myValues, 75);`
 
  `print("El percentil 75: ", myPercentileAc25);`
 
 
 _Ejemplo 4:_ Cálculo de las frecuencia absoluta de una variable
 
-`import frequency`
+`from statistics import frequency as freq`
 
 * _Cuantitativa:_
 
@@ -49,11 +49,11 @@ _Ejemplo 4:_ Cálculo de las frecuencia absoluta de una variable
 
 `frequency1 = []`
 
-`linfC = frequency.inferiorLimitClass(newValues3, 6)`
+`linfC = freq.inferior_limit_class_value(newValues3, 6)`
 
-`lsupC = frequency.superiorLimitClass(newValues3, 6)`
+`lsupC = freq.superior_limit_class-value(newValues3, 6)`
 
-`frequency1 = frequency.quantitativeVariableFrequency(newValues3, 6)`
+`frequency1 = freq.quantitative_frequency(newValues3, 6)`
 
 * _Cualitativa:_
 
@@ -63,6 +63,6 @@ _Ejemplo 4:_ Cálculo de las frecuencia absoluta de una variable
 
 `frequency2 = []`
 
-`categories = frequency.qualitativeVariableClass(newValues4);`
+`categories = freq.qualitative_classes(newValues4);`
 
-`frequency2 = frequency.qualitativeVariableFrequency(newValues4);`
+`frequency2 = freq.qualitative_frequency(newValues4);`
