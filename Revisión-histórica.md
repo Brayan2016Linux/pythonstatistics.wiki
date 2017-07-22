@@ -1,3 +1,8 @@
+Version: 1.2 Fecha 22/07/2017
+* Reordenamiento en carpetas por temática
+* Funcionalidades adicionales
+* Reordenamiento de módulos en paquetes
+
 Versión: 1.2 Fecha 19/02/2017
 * Rescritura en Python 3
 * Eliminación de clases para trabajar directamente importando el archivo
